@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+header {
+    background: #263b80;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.dashboard {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    flex: 1;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.card h3 {
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: 30px;
+    color: #263b80;
+}
+
+.present-card h2 {
+    color: green;
+}
+
+.absent-card h2 {
+    color: red;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000010;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #263b80;
+}
+
+.form {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin: 8px 0;
+}
+
+button {
+    background: #263b80;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4058ad;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background: #edf0fa;
+}
+
+.present-btn {
+    background: #198754;
+    margin-right: 5px;
+}
+
+.absent-btn {
+    background: #dc3545;
+}
+
+#message {
+    margin-top: 15px;
+    color: green;
+}
+
+@media (max-width: 650px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .form {
+        flex-direction: column;
+    }
+
+    .form input,
+    .form button {
+        width: 100%;
+    }
+
+    .container {
+        width: 95%;
+    }
+}
